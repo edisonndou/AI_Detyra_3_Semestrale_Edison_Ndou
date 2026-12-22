@@ -1,0 +1,17 @@
+Radha,Thellesia,Algoritmi,Nyjet,Koha_ms,Levizja,Piket_cp,PV
+Bardhe,1,MiniMax,9,0.493900,Qxd5,908,1. Qxd5
+Bardhe,1,Alpha-Beta,9,0.273900,Qxd5,908,1. Qxd5
+Bardhe,2,MiniMax,214,5.885300,Qxd5,896,1. Qxd5 f6
+Bardhe,2,Alpha-Beta,25,0.878100,Qxd5,896,1. Qxd5 f6
+Bardhe,3,MiniMax,4547,114.680000,Qxd5,931,1. Qxd5 f6 2. Qd7+
+Bardhe,3,Alpha-Beta,275,7.304400,Qxd5,931,1. Qxd5 f6 2. Qd7+
+Bardhe,4,MiniMax,109986,2770.204700,Qxd5,904,1. Qxd5 f5 2. Qe5+ Kh7
+Bardhe,4,Alpha-Beta,830,26.582400,Qxd5,904,1. Qxd5 f5 2. Qe5+ Kh7
+Zeze,1,MiniMax,29,0.817900,Qxf3+,-943,1...Qxf3+
+Zeze,1,Alpha-Beta,29,0.779800,Qxf3+,-943,1...Qxf3+
+Zeze,2,MiniMax,508,13.060800,Qg5+,0,1...Qg5+ 2. Kf1
+Zeze,2,Alpha-Beta,90,3.038300,Qg5+,0,1...Qg5+ 2. Kf1
+Zeze,3,MiniMax,12720,314.863800,Qxd4,-228,1...Qxd4 2. Kh3 Qxf2
+Zeze,3,Alpha-Beta,596,16.523900,Qxd4,-228,1...Qxd4 2. Kh3 Qxf2
+Zeze,4,MiniMax,289748,7448.118000,Qxd4,-116,1...Qxd4 2. Qg3 Qd5+ 3. f3
+Zeze,4,Alpha-Beta,2914,92.776700,Qxd4,-116,1...Qxd4 2. Qg3 Qd5+ 3. f3
